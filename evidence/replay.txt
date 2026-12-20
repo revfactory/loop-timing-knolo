@@ -1,0 +1,19 @@
+Loop Timing Lab | 2026-12-20 | local replay
+macOS, Node 26.15.1, npm 11.21.3. Package versions are in packages.txt.
+Installed 11 locked packages from npm with lifecycle scripts disabled.
+The two offline runs used different empty output directories.
+Both produced the same text below, the pinned image and successful
+checks. Fresh receipt IDs differ by run. The checked-in receipts and
+their verify and cite files are the portable examples.
+
+PASS new image equals fixture and official verify report
+knolo-mcp: serving stdio
+PASS 7 complete MCP lookups, 51 sections and a missing-path control
+PASS saved verify/cite and new export/verify/cite for one-frame-drift
+PASS saved verify/cite and new export/verify/cite for shared-tempo-drift
+PASS saved verify/cite and new export/verify/cite for fixed-start-delay
+PASS saved verify/cite and new export/verify/cite for equal-duration-rates
+PASS saved verify/cite and new export/verify/cite for endpoint-cancellation
+PASS saved verify/cite and new export/verify/cite for common-early-origin
+PASS saved verify/cite and new export/verify/cite for shortest-exact-phrase
+PASS save this output locally. The mount config and audit files contain local paths.

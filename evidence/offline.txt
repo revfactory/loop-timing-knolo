@@ -1,0 +1,4 @@
+PASS 7 saved receipts, 7 verify/cite pairs, 51 section bodies and the byte pin
+This fixture check does not run the Knolo CLI. See scripts/replay.cjs for a live run.
+PASS 7 example routes, 4 phrase cases, 4 unmatched boundaries, 6 out-of-scope requests and 10 invalid inputs
+PASS 936 mixed inputs, 106 exact positive crossings

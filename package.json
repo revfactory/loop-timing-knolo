@@ -1,0 +1,26 @@
+{
+  "name": "loop-timing-knolo",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node scripts/smoke.cjs",
+    "replay": "node scripts/replay.cjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.6",
+    "@knolo/exchange": "0.1.2",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.4",
+    "@modelcontextprotocol/core": "2.6.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "@opentelemetry/api": "1.9.1",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  },
+  "license": "Apache-2.0"
+}

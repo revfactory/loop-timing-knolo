@@ -1,0 +1,12 @@
+ok   drift: only one-frame-drift, 7 of 7 sections, whole card returned and equal to the file
+ok   shared: only shared-tempo-drift, 7 of 7 sections, whole card returned and equal to the file
+ok   offset: only fixed-start-delay, 7 of 7 sections, whole card returned and equal to the file
+ok   aligned: only equal-duration-rates, 7 of 7 sections, whole card returned and equal to the file
+ok   mixed: only endpoint-cancellation, 7 of 7 sections, whole card returned and equal to the file
+ok   origin: only common-early-origin, 7 of 7 sections, whole card returned and equal to the file
+ok   common phrase, 123 BPM: only shortest-exact-phrase, 9 of 9 sections, whole card returned and equal to the file
+limits of this lookup
+     shortest-exact-phrase with the standard server limit of 8 results, missing: ## Next action
+     a card that does not exist: "skills/volume-matching/SKILL.md" -> nothing
+     the same path without quotation marks: skills/endpoint-cancellation/SKILL.md -> endpoint-cancellation
+all equal server exit 0
